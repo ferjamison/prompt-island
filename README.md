@@ -2,7 +2,17 @@
 
 从屏幕顶部打开本机提示词库，搜索标题或正文，点标题填入刚才聊天框的光标位置。[项目范围](PROJECT.md)
 
-源码仓库：[ferjamison/prompt-island](https://github.com/ferjamison/prompt-island)，当前为私有仓库，默认分支 `main`。仓库包含源码、测试和项目文档；依赖、构建产物、安装包及本机真实提示词数据不提交。
+源码仓库：[ferjamison/prompt-island](https://github.com/ferjamison/prompt-island)，当前为公开仓库，默认分支 `main`。仓库包含源码、测试和项目文档；依赖、构建产物、安装包及本机真实提示词数据不提交。
+
+## 界面预览
+
+常用提示词小岛：
+
+![橘猫小岛与常用提示词快捷入口](docs/screenshots/quick-prompts.png)
+
+完整提示词面板：
+
+![完整提示词面板、搜索与青色光晕效果](docs/screenshots/full-library.png)
 
 应用显示名为 Prompt Island。小岛按 island-cat (3).html 显示：收起 160×28，悬停显示 360×76 的常用区；收起时无文字，橘色大头小猫会打盹、走动、蹲坐和倒挂；展开常用区时停止动作，只有确认插入成功才笑。窗口隐藏时暂停小猫计时和动画，显示时恢复。常用区显示真实提示词中使用次数最多的三条，「全部」打开同一个小岛中的完整面板。完整面板保留原配色、搜索、新建、Read、编辑删除菜单以及 Import / Export。
 
