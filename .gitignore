@@ -1,0 +1,26 @@
+node_modules/
+release/
+dist/
+native/bin/
+native/obj/
+tests/native/bin/
+tests/native/obj/
+
+# Unrelated local project and local service state
+/青岛/
+/.wrangler/
+
+# Local prompt data, secrets and machine-specific files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.pfx
+*.p12
+*.pem
+*.key
+/prompts.json
+/island-position.json
+.DS_Store
+Thumbs.db

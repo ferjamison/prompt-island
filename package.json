@@ -1,0 +1,68 @@
+{
+  "name": "prompt-island",
+  "version": "0.1.1",
+  "private": true,
+  "description": "A local prompt library for Windows",
+  "main": "dist/desktop/main.js",
+  "scripts": {
+    "dev": "npm run build && electron .",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.desktop.json --noEmit",
+    "build": "vite build && tsc -p tsconfig.desktop.json && dotnet build native/PromptIsland.Windows.csproj -c Release -o dist/windows --nologo",
+    "package:win": "npm run build && dotnet publish native/PromptIsland.Windows.csproj -c Release -r win-x64 --self-contained true -o dist/windows-package --nologo && electron-builder --win nsis --x64",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:browser": "node tests/browser.cjs",
+    "test:desktop": "node tests/desktop.cjs"
+  },
+  "build": {
+    "appId": "PromptIsland.Windows",
+    "productName": "Prompt Island",
+    "executableName": "PromptIsland",
+    "electronDist": "node_modules/electron/dist",
+    "artifactName": "PromptIsland-${version}-win-${arch}-setup.${ext}",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/desktop/**/*",
+      "dist/src/**/*",
+      "dist/ui/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "**/*.node"
+    ],
+    "extraResources": [
+      {
+        "from": "dist/windows-package",
+        "to": "windows",
+        "filter": [
+          "**/*",
+          "!**/*.pdb"
+        ]
+      }
+    ],
+    "npmRebuild": false,
+    "win": {
+      "target": "nsis",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "deleteAppDataOnUninstall": false
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "electron": "45.8.1",
+    "electron-builder": "26.18.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "~6.0.0",
+    "vite": "8.4.4"
+  },
+  "dependencies": {
+    "koffi": "3.5.0"
+  }
+}
