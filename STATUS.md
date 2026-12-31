@@ -2,6 +2,8 @@
 
 ## 当前完成情况
 
+任务 38 已完成。已在 ferjamison 账号创建私有仓库 https://github.com/ferjamison/prompt-island，初始化本地 Git 并上传 main 分支。上传范围为提示词岛源码、测试、配置和项目文档；已排除依赖、构建输出、安装包、本地服务状态、真实资料及无关子项目。候选文件检查未发现明显密钥内容。未更改产品功能或运行中的安装版。 [仓库任务](tasks/38-github-repository.md)
+
 任务 37 已完成 Windows 安装包交付。版本更新为 0.1.1，仅修改发布版本与项目记录，未修改功能代码。类型检查、构建和 npm run package:win 通过，产物为 release/PromptIsland-0.1.1-win-x64-setup.exe。
 
 已在本机实际安装，安装退出码 0，注册表记录为 Prompt Island 0.1.1，桌面及开始菜单快捷方式均指向安装目录的 PromptIsland.exe。安装版验证 app.isPackaged=true、版本 0.1.1、160×28 收起尺寸、橘猫图形、完整面板打开及收起通过；随包原生调用库能加载，Windows 输入助手可在自带运行环境中启动并响应无副作用的 clear 请求。实际安装版已正常运行。

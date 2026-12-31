@@ -61,5 +61,6 @@
 | [35 缩小小岛与鼠标穿透](35-small-island-hit-regions.md) | `done` | 160×28／360×76、缩小透明窗口，可见区可点击、透明区交给下方软件 |
 | [36 橘猫参考动作与隐藏暂停](36-orange-cat.md) | `done` | 橘猫按参考运动、收起无字、倒挂完整且不拦截鼠标、隐藏暂停和显示续接 |
 | [37 Windows 安装包交付](37-windows-installer.md) | `done` | 生成 0.1.1 安装包，本机安装并正常打开，快捷方式有效，原数据保持一致 |
+| [38 GitHub 仓库归档](38-github-repository.md) | `done` | 新建私有仓库并上传 main 分支，只包含本项目源码、测试和文档 |
 
 P0 已验收，第二台 Windows 电脑的迁移实测因当前无需求而暂缓。验收用临时数据，结果记录在 [STATUS.md](../STATUS.md)，已采用的默认值见 [DECISIONS.md](../DECISIONS.md)。

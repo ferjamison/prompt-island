@@ -106,4 +106,6 @@
 
 ## 后续开发
 
+源码保存在私有仓库 [ferjamison/prompt-island](https://github.com/ferjamison/prompt-island)，默认分支 main。仓库只包含本项目源码、测试和上下文文档；真实提示词数据、安装包、依赖、构建目录和同目录中的其他项目不上传。 [任务 38](tasks/38-github-repository.md)
+
 进度见 [STATUS.md](STATUS.md)，已定和待定的事项见 [DECISIONS.md](DECISIONS.md)，实现与验收见 [任务清单](tasks/README.md)。开发过程遵循 [AGENTS.md](AGENTS.md)。
